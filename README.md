@@ -1,6 +1,8 @@
 <h1 align="center">CFXScope</h1>
 
-<p align="center">A Python CLI for public FiveM server listings by <a href="https://github.com/wqzx0">WQZX</a>.</p>
+<p align="center">Look up public FiveM server listings using a CFX join code or link.</p>
+
+<p align="center">Python 3.11+ · CLI · <a href="https://github.com/wqzx0">WQZX</a></p>
 
 <p align="center">
   <img src="assets/preview.webp" alt="CFXScope terminal showing a FiveM server listing and available actions">
