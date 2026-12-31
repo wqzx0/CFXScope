@@ -54,17 +54,6 @@ python main.py abcdef
 
 Exports go to `exports/<code>.json` and `exports/<code>.txt` under the current working directory. Re-exporting replaces the corresponding file. JSON uses `null` for missing fields. Set `NO_COLOR=1` to disable ANSI styling.
 
-## Example output
-
-```text
-Server lookup  /  v1.0.0                                         WQZX
-─────────────────────────────────────────────────────────────────────
-
-CFX join link or code                                    exit to quit
-❯  abc
-• Enter a 6- or 7-character join code or a cfx.re/join/ link.
-```
-
 ## Data and limitations
 
 The player count comes from the listing. The displayed roster can be shorter when names are withheld. Both export formats include published display names only, without player identifiers, IP addresses or profile links.
